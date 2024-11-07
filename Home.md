@@ -1,1 +1,1 @@
-Welcome to the pydantic-set-operations wiki!
+Welcome to the `pydantic-set-operations` wiki!
