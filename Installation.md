@@ -1,1 +1,0 @@
-Install using `pip install -U pydantic-set-operations`.
