@@ -6,8 +6,6 @@ Creates a new model by merging fields from the current model (`self`) and anothe
 
 - `_name` (`str`): The name for the resulting model.
 - `other` (`ExtendedBaseModel`): The model to merge fields with.
-- `__config__` (ConfigDict): A Pydantic's config dictionary to use.
-- `__validators__` (dict[str, Callable[..., Any]]): A Pydantic's validators'.
 
 **Returns**
 
@@ -42,8 +40,6 @@ Creates a new model by excluding specified fields from the current model.
 **Parameters**
 
 - `_name` (`str`): The name for the resulting model.
-- `__config__` (ConfigDict): A Pydantic's config dictionary to use.
-- `__validators__` (dict[str, Callable[..., Any]]): A Pydantic's validators'.
 - `*excluded_fields` (`str`): Fields to exclude from the model.
 
 **Returns**
@@ -75,8 +71,6 @@ Creates a new model containing only the specified fields.
 **Parameters**
 
 - `_name` (`str`): The name for the resulting model.
-- `__config__` (ConfigDict): A Pydantic's config dictionary to use.
-- `__validators__` (dict[str, Callable[..., Any]]): A Pydantic's validators'.
 - `*included_fields` (`str`): Fields to include in the model.
 
 **Returns**
