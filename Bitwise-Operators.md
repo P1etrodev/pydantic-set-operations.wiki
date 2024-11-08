@@ -39,7 +39,7 @@ class ModelA(ExtendedBaseModel):
 	password: str
 
 
-class ModelB(ExttendedBaseModel):
+class ModelB(ExtendedBaseModel):
 	password: str
 
 
